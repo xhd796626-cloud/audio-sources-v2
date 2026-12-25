@@ -1,0 +1,46 @@
+{
+  "protocol": "melune-ext/v1",
+  "schemaVersion": 2,
+  "v2Capabilities": [
+    "workspace.home",
+    "workspace.library",
+    "workspace.playlist",
+    "workspace.search",
+    "workspace.hotSearch",
+    "workspace.lyrics",
+    "workspace.comments",
+    "workspace.profile",
+    "audio.resolver",
+    "auth.qr",
+    "auth.web"
+  ],
+  "id": "src-qq-v2",
+  "name": "QQ 音乐源",
+  "version": "2.0.0",
+  "platforms": [
+    "android",
+    "ios",
+    "desktop"
+  ],
+  "author": "audio-sources-v2",
+  "license": "MIT",
+  "category": "audio",
+  "icon": "music",
+  "featured": true,
+  "presentation": "page",
+  "entrySurface": "library",
+  "tagline": "独立 QQ 音乐 v2 工作区 · QQ/微信双扫码与网页登录 · 严拒 30 秒试听片段",
+  "description": "模块化 QQ 音乐源（schemaVersion 2）：完整实现主页热榜、红心/自建/收藏歌单库、歌单直读、歌曲/歌单/歌手/专辑分域检索、热搜词、歌词与热评拉取，支持 QQ 与微信扫码及官方网页登录，并严格拦截 RS02/is_try 等 30 秒试听片段。",
+  "entry": "index.js",
+  "sha256": "322983c9313f601443d578c127be93cf4fa5e22b45ffda3382293847b95c7b05",
+  "minAppVersion": "2.8.7",
+  "homepage": "https://github.com/xhd796626-cloud/audio-sources-v2/tree/main/plugins/src-qq-v2",
+  "permissions": [
+    "network",
+    "storage",
+    "audio.resolver",
+    "player.control",
+    "local.playlist",
+    "ui.panel"
+  ]
+}

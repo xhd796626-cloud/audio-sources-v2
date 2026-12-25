@@ -1,0 +1,44 @@
+{
+  "protocol": "melune-ext/v1",
+  "schemaVersion": 2,
+  "v2Capabilities": [
+    "workspace.home",
+    "workspace.library",
+    "workspace.playlist",
+    "workspace.search",
+    "workspace.hotSearch",
+    "workspace.profile",
+    "audio.resolver",
+    "auth.qr",
+    "auth.web"
+  ],
+  "id": "src-bilibili-v2",
+  "name": "B 站音频源",
+  "version": "2.0.0",
+  "platforms": [
+    "android",
+    "ios",
+    "desktop"
+  ],
+  "author": "audio-sources-v2",
+  "license": "MIT",
+  "category": "audio",
+  "icon": "disc",
+  "featured": true,
+  "presentation": "page",
+  "entrySurface": "library",
+  "tagline": "独立 Bilibili v2 音频工作区 · 免登录 DASH 192K 直出 · 收藏夹与分 P 展开",
+  "description": "模块化 B 站音频源（schemaVersion 2）：免登录即直出 DASH 192K 音轨（附带官方 Referer 请求头），支持音乐区榜单、个人收藏夹库、多 P 视频展开、分域检索、热搜词、原生扫码与移动 H5 / 桌面网页登录（大会员解锁 Hi-Res FLAC）。",
+  "entry": "index.js",
+  "sha256": "865b5571e7e07371406fbaa1c77f22f8f52e8b73e97d0a387e087365534618e5",
+  "minAppVersion": "2.8.7",
+  "homepage": "https://github.com/xhd796626-cloud/audio-sources-v2/tree/main/plugins/src-bilibili-v2",
+  "permissions": [
+    "network",
+    "storage",
+    "audio.resolver",
+    "player.control",
+    "local.playlist",
+    "ui.panel"
+  ]
+}

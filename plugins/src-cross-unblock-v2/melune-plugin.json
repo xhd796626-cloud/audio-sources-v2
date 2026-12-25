@@ -1,0 +1,36 @@
+{
+  "protocol": "melune-ext/v1",
+  "schemaVersion": 2,
+  "v2Capabilities": [
+    "audio.resolver",
+    "audio.crossBridge",
+    "audio.diagnostics"
+  ],
+  "id": "src-cross-unblock-v2",
+  "name": "跨源自动解灰桥",
+  "version": "2.0.0",
+  "platforms": [
+    "android",
+    "ios",
+    "desktop"
+  ],
+  "author": "audio-sources-v2",
+  "license": "MIT",
+  "category": "audio",
+  "icon": "sparkles",
+  "featured": true,
+  "presentation": "sheet",
+  "entrySurface": "library",
+  "tagline": "轻量跨源桥接调度器 · 按自定义优先级透明联调已安装音源插件 · 试听过滤与诊断",
+  "description": "纯轻量级跨源解灰桥（schemaVersion 2）：不重复内置冗余接口，自动感知并按用户可调优先级调度已安装的模块化音源插件（网易云 / QQ / 酷我咪咕 / B站 / YouTube），内置防试听拦截、单曲锁源与实时命中诊断面板。",
+  "entry": "index.js",
+  "sha256": "1bcce659c293f8f927a0123db4dfc10b9bf375174e7614950d30fde3fe759408",
+  "minAppVersion": "2.8.7",
+  "homepage": "https://github.com/xhd796626-cloud/audio-sources-v2/tree/main/plugins/src-cross-unblock-v2",
+  "permissions": [
+    "network",
+    "storage",
+    "audio.resolver",
+    "ui.panel"
+  ]
+}

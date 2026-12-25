@@ -1,0 +1,46 @@
+{
+  "protocol": "melune-ext/v1",
+  "schemaVersion": 2,
+  "v2Capabilities": [
+    "workspace.home",
+    "workspace.library",
+    "workspace.playlist",
+    "workspace.search",
+    "workspace.hotSearch",
+    "workspace.lyrics",
+    "workspace.comments",
+    "workspace.profile",
+    "audio.resolver",
+    "auth.qr",
+    "auth.web"
+  ],
+  "id": "src-netease-v2",
+  "name": "网易云音乐源",
+  "version": "2.0.0",
+  "platforms": [
+    "android",
+    "ios",
+    "desktop"
+  ],
+  "author": "audio-sources-v2",
+  "license": "MIT",
+  "category": "audio",
+  "icon": "music",
+  "featured": true,
+  "presentation": "page",
+  "entrySurface": "library",
+  "tagline": "独立网易云 v2 工作区 · 热榜/歌单/分类型检索/双语歌词/热评 · 严拒试听片段",
+  "description": "模块化网易云音乐源（schemaVersion 2）：完整支持主页热榜、个人云歌单库、歌单直读、歌曲/歌单/歌手/专辑分域搜索、热搜榜、逐行与翻译/罗马音歌词、热门与最新评论、原生扫码与官方网页登录，并严格拦截 freeTrialInfo 试听片段。",
+  "entry": "index.js",
+  "sha256": "79e59411fc0ee77dc29292f37eb6f80c682fae330a09b78ebd763ecc3a6ac3b8",
+  "minAppVersion": "2.8.7",
+  "homepage": "https://github.com/xhd796626-cloud/audio-sources-v2/tree/main/plugins/src-netease-v2",
+  "permissions": [
+    "network",
+    "storage",
+    "audio.resolver",
+    "player.control",
+    "local.playlist",
+    "ui.panel"
+  ]
+}

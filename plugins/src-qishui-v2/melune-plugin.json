@@ -1,0 +1,43 @@
+{
+  "protocol": "melune-ext/v1",
+  "schemaVersion": 2,
+  "v2Capabilities": [
+    "workspace.home",
+    "workspace.library",
+    "workspace.playlist",
+    "workspace.search",
+    "workspace.hotSearch",
+    "workspace.profile",
+    "audio.resolver",
+    "auth.web"
+  ],
+  "id": "src-qishui-v2",
+  "name": "汽水音乐源",
+  "version": "2.0.0",
+  "platforms": [
+    "android",
+    "ios",
+    "desktop"
+  ],
+  "author": "audio-sources-v2",
+  "license": "MIT",
+  "category": "audio",
+  "icon": "sparkles",
+  "featured": true,
+  "presentation": "page",
+  "entrySurface": "library",
+  "tagline": "独立汽水音乐 v2 工作区 · 抖音热歌榜 · 汽水短链与高清封面直解 · 抖音移动网页登录",
+  "description": "模块化汽水音乐源（schemaVersion 2）：集成抖音热歌榜主页、已导入汽水歌单曲库、经验证的汽水短链/HTML _ROUTER_DATA 解析器（完整处理 medias 与 ~c5_720x720.jpeg 封面组装）、抖音官方网页登录及跨源桥接播放。",
+  "entry": "index.js",
+  "sha256": "9d40438a71dbadce13416ae30c7dc6f35d9e364e001742c670dea4616c05d856",
+  "minAppVersion": "2.8.7",
+  "homepage": "https://github.com/xhd796626-cloud/audio-sources-v2/tree/main/plugins/src-qishui-v2",
+  "permissions": [
+    "network",
+    "storage",
+    "audio.resolver",
+    "player.control",
+    "local.playlist",
+    "ui.panel"
+  ]
+}

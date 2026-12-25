@@ -1,0 +1,43 @@
+{
+  "protocol": "melune-ext/v1",
+  "schemaVersion": 2,
+  "v2Capabilities": [
+    "workspace.home",
+    "workspace.library",
+    "workspace.playlist",
+    "workspace.search",
+    "workspace.hotSearch",
+    "workspace.profile",
+    "audio.resolver",
+    "auth.web"
+  ],
+  "id": "src-kuwo-migu-v2",
+  "name": "酷我 & 咪咕音源",
+  "version": "2.0.0",
+  "platforms": [
+    "android",
+    "ios",
+    "desktop"
+  ],
+  "author": "audio-sources-v2",
+  "license": "MIT",
+  "category": "audio",
+  "icon": "music",
+  "featured": true,
+  "presentation": "page",
+  "entrySurface": "library",
+  "tagline": "双工作区（酷我 + 咪咕）· 免登录全库直搜与直链取流 · 移动/桌面官方网页登录",
+  "description": "模块化酷我与咪咕双音源（schemaVersion 2）：同时提供酷我音乐与咪咕音乐两大独立工作区、热门榜单、分域检索、多档音质直链出流，并适配移动端 m.kuwo.cn/newh5app/ 与 m.music.migu.cn/v5/ 官方网页登录。",
+  "entry": "index.js",
+  "sha256": "c2ba2e0de33ca80b496692ce1a13fee69b2a5c1ce3f769c58e30659ced65a397",
+  "minAppVersion": "2.8.7",
+  "homepage": "https://github.com/xhd796626-cloud/audio-sources-v2/tree/main/plugins/src-kuwo-migu-v2",
+  "permissions": [
+    "network",
+    "storage",
+    "audio.resolver",
+    "player.control",
+    "local.playlist",
+    "ui.panel"
+  ]
+}

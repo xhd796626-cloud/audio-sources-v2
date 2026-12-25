@@ -1,0 +1,43 @@
+{
+  "protocol": "melune-ext/v1",
+  "schemaVersion": 2,
+  "v2Capabilities": [
+    "workspace.home",
+    "workspace.library",
+    "workspace.playlist",
+    "workspace.search",
+    "workspace.hotSearch",
+    "workspace.profile",
+    "audio.resolver",
+    "auth.web"
+  ],
+  "id": "src-youtube-v2",
+  "name": "YouTube Music 源",
+  "version": "2.0.0",
+  "platforms": [
+    "android",
+    "ios",
+    "desktop"
+  ],
+  "author": "audio-sources-v2",
+  "license": "MIT",
+  "category": "audio",
+  "icon": "music",
+  "featured": false,
+  "presentation": "page",
+  "entrySurface": "library",
+  "tagline": "独立 YouTube Music v2 工作区 · InnerTube M4A/AAC 直出 · Piped/Invidious/自定义节点回退",
+  "description": "模块化 YouTube Music 源（schemaVersion 2）：支持全站与 YTM 分域检索（歌曲/歌单/歌手/专辑）、公开播放列表导入、InnerTube 原生 M4A/AAC 直出、可配置 Piped/Invidious/自定义桥接回退节点及官方网页 Cookie 登录。",
+  "entry": "index.js",
+  "sha256": "0800711e13376d71b2d34db89d7b2d3cce70bce8ce117eeec290542fee2fe9ad",
+  "minAppVersion": "2.8.7",
+  "homepage": "https://github.com/xhd796626-cloud/audio-sources-v2/tree/main/plugins/src-youtube-v2",
+  "permissions": [
+    "network",
+    "storage",
+    "audio.resolver",
+    "player.control",
+    "local.playlist",
+    "ui.panel"
+  ]
+}
